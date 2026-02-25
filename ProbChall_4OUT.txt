@@ -1,0 +1,15 @@
+Enter score for Exam 1: 90
+Enter score for Exam 2: 95
+Enter score for Exam 3: 86
+Average = 90.3
+Letter Grade = A
+Enter score for Exam 1: 89
+Enter score for Exam 2: 70
+Enter score for Exam 3: 80
+Average = 79.7
+Letter Grade = C
+Enter score for Exam 1: 76
+Enter score for Exam 2: 50
+Enter score for Exam 3: 52
+Average = 59.3
+Letter Grade = F

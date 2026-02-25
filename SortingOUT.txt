@@ -1,0 +1,12 @@
+Enter the first number: 3
+Enter the second number: 2
+Enter the third number: 1
+The inputs sorted smallest to largest are: 1 2 3
+Enter the first number: 2
+Enter the second number: 3
+Enter the third number: 1
+The inputs sorted smallest to largest are: 1 2 3
+Enter the first number: 1
+Enter the second number: 3
+Enter the third number: 2
+The inputs sorted smallest to largest are: 1 2 3
